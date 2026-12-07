@@ -63,10 +63,10 @@
       <article class="entry">
         <div>
           <h3>인휠 모터용 유성기어 최적설계 — 공진을 피하면서 부피 최소화</h3>
-          <p class="meta"><span>종합설계 2025. 03 – 06 · 졸업논문 2025. 11</span><span>3인 팀</span><span>MATLAB, ANSYS Modal, ROMAX</span></p>
+          <p class="meta"><span>종합설계 · 졸업논문 2025. 01 – 06</span><span>3인 팀</span><span>MATLAB, ANSYS Modal, ROMAX</span></p>
           <ul>
             <li>EMRAX 228 모터 4개로 아이오닉 5급 휠 토크를 내는 조건에서, ISO 6336/AGMA 강도 기준 아래 모듈·잇수·치폭·축경을 설계변수로 잡았습니다.</li>
-            <li>370만 개가 넘는 조합을 걸러 98,530개의 가능한 기어 세트를 얻었습니다. 전부 모달 해석을 돌리는 대신 ANSYS 결과로 GPR 대리모델을 학습시키고, 학습에 쓰지 않은 형상으로 확인했습니다(평균 상대오차 1.91%).</li>
+            <li>370만 개 이상의 설계 조합을 탐색해 98,530개의 가능한 기어 세트를 도출했습니다. 전부 모달 해석을 돌리는 대신 ANSYS 결과로 GPR 대리모델을 학습시키고, 학습에 쓰지 않은 형상으로 확인했습니다(평균 상대오차 1.91%).</li>
             <li>최종안(모듈 2.68, 60T/12T, 치폭 59 mm, 3.94×10⁶ mm³)을 ANSYS와 ROMAX로 다시 확인했습니다. S<sub>H</sub> 3.24, S<sub>F</sub> 3.18, 맞물림 주파수 ±10% 안에 공진 없음.</li>
           </ul>
           <p class="links"><a href="pdf/planetary-gear-thesis.pdf">논문 (PDF)</a><a href="pdf/planetary-gear-slides.pdf">발표 자료 (PDF)</a></p>
@@ -90,11 +90,12 @@
 
       <article class="entry">
         <div>
-          <h3>다상유동 탱크 충전 해석</h3>
+          <h3>물탱크 Sloshing(자유수면) 다상유동 해석</h3>
           <p class="meta"><span>서강대 다상열전달 연구실 학부연구생 2025. 07 – 08</span><span>개인</span><span>Ansys Fluent (VOF)</span></p>
           <ul>
-            <li>빈 탱크에 물이 들어와 떨어지는 2D 자유표면 유동입니다. 처음에는 잔차가 10²⁰ 이상으로 발산했는데, 원인은 Courant 조건이었습니다. 격자 1 mm, 유속 약 1 m/s, CFL 0.2로 시간 간격 상한이 0.0002초가 되고, 2초를 보려면 1만 스텝이 필요했습니다.</li>
-            <li>VOF와 VOF–Level Set 결합 모델을 경계면 선명도로 비교한 뒤 결합 모델을 썼습니다.</li>
+            <li>ANSYS Fluent로 물탱크 Sloshing(자유수면 유동)을 해석했습니다.</li>
+            <li>반복되던 발산의 원인을 격자 크기, 유속, 시간 간격을 기록해 비교하며 좁혔고, Courant 조건에 맞춰 시간 간격을 정해 해결했습니다.</li>
+            <li>VOF 단독 모델과 VOF–Level Set 결합 모델의 질량 보존성과 자유표면 형상을 비교했습니다.</li>
           </ul>
           <p class="links"><a href="pdf/sogang-multiphase-report.pdf">랩미팅 보고서 (PDF)</a></p>
         </div>
@@ -104,10 +105,10 @@
       <article class="entry">
         <div>
           <h3>쿼터카 서스펜션 — 감쇠비 고르기</h3>
-          <p class="meta"><span>기계요소설계 2024. 11 – 12</span><span>4인 팀</span><span>MATLAB Simulink / Simscape</span></p>
+          <p class="meta"><span>건국대학교 공학교육혁신사업단 교내 요소설계 경진대회 2025. 09 – 12</span><span>4인 팀</span><span>MATLAB Simulink / Simscape</span></p>
           <ul>
             <li>2자유도 모델(현가상 질량 450 kg, 현가하 50 kg, 강성 12,500·160,000 N/m)에 노면 요철, 3 cm 단차, 주차장 경사로, 과속방지턱 네 가지 입력을 줬습니다.</li>
-            <li>ζ를 0.25~1.0으로 바꿔 보니 감쇠가 클수록 잔향은 줄지만 차체 가속도 최댓값은 커졌습니다. "두 번째 출렁임이 없으면서 가속도가 가장 낮은 값"을 기준으로 ζ = 0.4 (c = 1,900 N·s/m)를 골랐습니다.</li>
+            <li>ζ를 0.25~1.0으로 바꿔 보니 감쇠가 클수록 잔진동은 줄지만 차체 가속도 최댓값은 커졌습니다. 차체 가속도와 잔진동을 기준으로, 두 번째 출렁임이 없으면서 가속도가 가장 낮은 ζ = 0.4 (c = 1,900 N·s/m)를 골랐습니다.</li>
           </ul>
           <p class="links"><a href="pdf/quarter-car-simulink.pdf">발표 자료 (PDF)</a></p>
         </div>
